@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="-KGLsTy3xOV9hXGGUSe8MruG_RaKinUYLbu58eJ5z8I" />
+  <meta name="description" content="Sha Homemade Cake — homemade cakes made with love in Kandana, Sri Lanka.">
+  <title>Sha Homemade Cake | Cakes made with love</title>
+  <link rel="icon" href="logo.jpeg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Sha Homemade Cake home">
+      <img src="logo.jpeg" alt="Sha Cake logo">
+      <span><strong>Sha Homemade Cake</strong><small>Sweet moments, made with love</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a><a href="#cakes">Our Cakes</a><a href="#about">About</a><a href="#order">Order</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">HOMEMADE WITH LOVE</span>
+        <h1>A little sweetness<br><em>for every</em> occasion.</h1>
+        <p>Beautiful homemade cakes, lovingly prepared for birthdays, celebrations and your sweetest everyday moments.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#cakes">Explore our cakes</a>
+          <a class="button button-light" href="#order">Order a cake</a>
+        </div>
+        <div class="hero-note">Made fresh • Made with care • Made for you</div>
+      </div>
+      <div class="hero-art" aria-label="Cake illustration">
+        <div class="sun"></div><div class="cake-illustration">
+          <div class="cake-top"><span class="berry b1"></span><span class="berry b2"></span><span class="berry b3"></span></div>
+          <div class="cake-layer layer-one"></div><div class="cake-layer layer-two"></div>
+          <div class="plate"></div><span class="spark s1">✦</span><span class="spark s2">✧</span><span class="spark s3">✦</span>
+        </div>
+        <div class="art-caption">Baked with a happy heart ♡</div>
+      </div>
+    </section>
+
+    <section class="section cakes-section" id="cakes">
+      <div class="section-heading">
+        <div><span class="eyebrow">OUR SWEET COLLECTION</span><h2>Find your <em>favourite</em></h2></div>
+        <p>From little treats to celebration centrepieces, there's a cake for every lovely moment.</p>
+      </div>
+      <div class="cake-grid" id="cakeGrid"></div>
+      <p class="empty-note" id="emptyNote" hidden>No cakes added yet. Use “Add a cake” to show your latest creations.</p>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-stamp"><img src="logo.jpeg" alt="Sha Cake logo"></div>
+      <div class="about-copy"><span class="eyebrow">A LITTLE ABOUT US</span><h2>Every cake has<br>a <em>story to tell.</em></h2>
+        <p>Sha Homemade Cake is all about sharing joy through homemade sweetness. Each cake is made with care and a little extra love, so your special moments feel even more special.</p>
+        <a class="text-link" href="#order">Let's make something sweet <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="order-section" id="order">
+      <div class="order-card">
+        <span class="eyebrow">LET'S CELEBRATE</span>
+        <h2>Your special day<br>deserves a <em>sweet cake.</em></h2>
+        <p>Tell us what you're dreaming of. Contact us to discuss your cake, design and preferred date.</p>
+        <a class="button button-dark" id="whatsappLink" href="https://wa.me/94771715121?text=Hello%20Sha%20Homemade%20Cake!%20I%20would%20like%20to%20order%20a%20cake." target="_blank" rel="noopener">Order on WhatsApp</a>
+        <div class="contact-details"><span>☎ +94 77 171 5121</span><span>⌖ Kandana, Sri Lanka</span></div>
+      </div>
+      <div class="order-decoration"><span>♡</span><div class="mini-cake"><i></i><b></b><small></small></div><p>Made just for you</p></div>
+    </section>
+  </main>
+
+  <footer><a class="footer-brand" href="#home">Sha Homemade Cake</a><span>Handmade sweetness from Kandana</span><span>© <span id="year"></span> Sha Homemade Cake</span></footer>
+
+  <button class="admin-open" id="adminOpen" title="Manage cakes">＋ Add a cake</button>
+  <dialog id="adminDialog">
+    <form id="cakeForm" class="admin-form">
+      <button type="button" class="dialog-close" id="dialogClose" aria-label="Close">×</button>
+      <span class="eyebrow">YOUR CAKE COLLECTION</span><h2>Add a new cake</h2>
+      <p class="admin-help">Add a photo and details of your latest cake. Cakes are saved online so every customer can see them.</p>
+      <label>Owner password<input name="adminPassword" type="password" required autocomplete="current-password" placeholder="Enter your owner password"></label>
+      <label>Cake name<input name="name" required maxlength="70" placeholder="e.g. Chocolate drip cake"></label>
+      <label>Short description<textarea name="description" rows="3" maxlength="180" placeholder="Describe your delicious cake"></textarea></label>
+      <label>Price (optional)<input name="price" maxlength="30" placeholder="e.g. From Rs. 3,500"></label>
+      <label>Upload cake photo<input name="photo" type="file" accept="image/*" required></label>
+      <button class="button button-dark submit-button" type="submit">Add to website</button>
+      <button class="button button-light submit-button" id="unlockManagement" type="button">Unlock cake management</button>
+      <button class="button button-light submit-button" id="importCakes" type="button">Import cakes saved on this device</button>
+      <p class="admin-status" id="adminStatus" role="status"></p>
+    </form>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
